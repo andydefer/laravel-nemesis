@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a53f5e7c5f442e16e4d12f7d046d800d",
+    "content-hash": "de8ed123d0eeacd09a75a2eb6e64330e",
     "packages": [
         {
             "name": "andydefer/algo-kit",
@@ -405,16 +405,16 @@
         },
         {
             "name": "andydefer/laravel-repository",
-            "version": "v2.17.37",
+            "version": "v2.17.38",
             "source": {
                 "type": "git",
                 "url": "https://github.com/andydefer/laravel-repository.git",
-                "reference": "a134908918b7a55c02d5cc51dfa338ca60f430cc"
+                "reference": "bf04c137a94ab63b7faa5459cdc29d5bd56ce908"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/andydefer/laravel-repository/zipball/a134908918b7a55c02d5cc51dfa338ca60f430cc",
-                "reference": "a134908918b7a55c02d5cc51dfa338ca60f430cc",
+                "url": "https://api.github.com/repos/andydefer/laravel-repository/zipball/bf04c137a94ab63b7faa5459cdc29d5bd56ce908",
+                "reference": "bf04c137a94ab63b7faa5459cdc29d5bd56ce908",
                 "shasum": ""
             },
             "require": {
@@ -454,9 +454,9 @@
             "description": "A lightweight, type-safe repository pattern implementation for Laravel",
             "support": {
                 "issues": "https://github.com/andydefer/laravel-repository/issues",
-                "source": "https://github.com/andydefer/laravel-repository/tree/v2.17.37"
+                "source": "https://github.com/andydefer/laravel-repository/tree/v2.17.38"
             },
-            "time": "2026-10-21T08:56:23+00:00"
+            "time": "2026-11-28T11:50:16+00:00"
         },
         {
             "name": "andydefer/php-client",
